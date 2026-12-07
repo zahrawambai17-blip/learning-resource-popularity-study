@@ -1,28 +1,30 @@
-##Learning Resource Popularity Study##
+## Learning Resource Popularity Study
 
 Schools don't know which learning resources actually help students. This project uses the Open University Learning Analytics Dataset (OULAD) to compare how popular each learning material is with how much it actually helps, and shows why the two are different.
 
-#Main finding: popularity says almost nothing about impact. Without adjustment, 120 of 168 materials looked helpful. After accounting for each student's prior ability and overall activity, the average effect was 0.02 points, and popularity and impact were barely related (correlation 0.07).
+## Main finding: 
+popularity says almost nothing about impact. Without adjustment, 120 of 168 materials looked helpful. After accounting for each student's prior ability and overall activity, the average effect was 0.02 points, and popularity and impact were barely related (correlation 0.07).
 
-Submission links
-Notebook (HTML export): analysis.html (add the link)
-Presentation (PDF): (add direct link, not Google Drive)
-Demo video (3 to 5 minutes): (add link)
-What I built
-Data preparation: filters the full OULAD to module AAA (748 students, two presentations).
-Cleaning: every decision is logged in the notebook (missing values, banked scores, duplicate clicks).
-Usage trends and cohort comparisons: weekly clicks, activity types, age band, deprivation band, presentation.
-Popularity vs. learning impact: adjusted comparison of 168 materials with bootstrap uncertainty and a shuffle test.
-Teacher report: sorts materials into REVIEW, KEEP, MONITOR and NO EVIDENCE.
-Rule-based material tagger (optional AI feature): tags materials by content kind, course block and relative audience level, with a fallback.
-Key results
+## Submission links
+1. Notebook (HTML export): analysis.html (add the link)
+2. Presentation (PDF): (add direct link, not Google Drive)
+3. Demo video: (add link)
+   
+## What I built
+1. Data preparation: filters the full OULAD to module AAA (748 students, two presentations).
+2. Cleaning: every decision is logged in the notebook (missing values, banked scores, duplicate clicks).
+3. Usage trends and cohort comparisons: weekly clicks, activity types, age band, deprivation band, presentation.
+4. Popularity vs. learning impact: adjusted comparison of 168 materials with bootstrap uncertainty and a shuffle test.
+5. Teacher report: sorts materials into REVIEW, KEEP, MONITOR and NO EVIDENCE.
+6. Rule-based material tagger (optional AI feature): tags materials by content kind, course block and relative audience level, with a fallback.
+## Key results
 Check	Result
-Materials analysed	168 (those with at least 30 uses)
-Looked helpful without adjustment	120 of 168 (average +3.0 points)
-Average effect after adjustment	0.02 points (5 positive, 8 negative)
-Correlation of popularity and impact	0.07
-"Significant" materials: real vs. shuffled data	13 vs. about 13 (range 5 to 25)
-Tagger block agreement, split halves	98%
+1. Materials analysed	168 (those with at least 30 uses)
+2. Looked helpful without adjustment	120 of 168 (average +3.0 points)
+3. Average effect after adjustment	0.02 points (5 positive, 8 negative)
+4. Correlation of popularity and impact	0.07
+5. "Significant" materials: real vs. shuffled data	13 vs. about 13 (range 5 to 25)
+6. Tagger block agreement, split halves	98%
 Tagger level agreement, split halves	54% (chance is 33%)
 
 The shuffle test matters: random data produces about as many "significant" materials as the real data, so individual results are leads for human review, not conclusions.
@@ -38,20 +40,19 @@ data/                      cleaned data and outputs
   clean_students.csv, clean_assessments.csv, clean_clicks.csv
   student_engagement.csv, material_impact.csv
   teacher_report.csv, material_tags.csv
-How to reproduce
-Install Python 3.9 or newer, then create and activate a virtual environment:
-python -m venv venv
-venv\Scripts\activate        (Windows)
-source venv/bin/activate     (Mac/Linux)
-Install packages: pip install -r requirements.txt
-Download OULAD (see Data source below), unzip it into a folder named oulad_raw/ next to this README.
-Run python prepare_subset.py. This creates the data/ folder with module AAA only.
-Run jupyter notebook, open analysis.ipynb, and choose Kernel > Restart & Run All.
-Run the tests: python -m pytest -v (expect 7 passed). Run the notebook first, because the tests check its output files.
+## How to reproduce
+1. Install Python 3.9 or newer, then create and activate a virtual environment:
+           -python -m venv venv
+           -venv\Scripts\activate        (Windows)
+2. Install packages: pip install -r requirements.txt
+3. Download OULAD (see Data source below), unzip it into a folder named oulad_raw/ next to this README.
+4. Run python prepare_subset.py. This creates the data/ folder with module AAA only.
+5. Run jupyter notebook, open analysis.ipynb, and choose Kernel > Restart & Run All.
+6. Run the tests: python -m pytest -v (expect 7 passed). Run the notebook first, because the tests check its output files.
 
 The full raw data (about 450 MB) is not in this repository.
 
-Data source
+## Data source
 
 Kuzilek, J., Hlosta, M., & Zdrahal, Z. (2017). Open University Learning Analytics dataset. Scientific Data, 4:170171. Licence: CC BY 4.0.
 
@@ -84,7 +85,7 @@ Testing: students were split randomly in half and the materials tagged separatel
 
 What I verified myself: the first version made early materials look "Support" and late ones "Stretch". That was survivorship bias (weaker students drop out), so levels are now compared only within the same block. Only about 186 of roughly 390 materials had enough users to get a block tag.
 
-Limitations
+## Limitations
 Observational data: the results show association, not cause.
 One module (AAA) and two presentations, from a UK distance-learning university, not a school.
 Materials have no titles, so a flagged material can't be named.
