@@ -33,7 +33,7 @@ popularity says almost nothing about impact. Without adjustment, 120 of 168 mate
 The shuffle test matters: random data produces about as many "significant" materials as the real data, so individual results are leads for human review, not conclusions.
 
 ## Project structure
-
+'''text
 README.md                  this file
 analysis.ipynb             the full analysis (run top to bottom)
 analysis.html              HTML export of the notebook
@@ -44,6 +44,7 @@ data/                      cleaned data and outputs
   clean_students.csv, clean_assessments.csv, clean_clicks.csv
   student_engagement.csv, material_impact.csv
   teacher_report.csv, material_tags.csv
+  
 ## How to reproduce
 1. Install Python 3.9 or newer, then create and activate a virtual environment:
            -python -m venv venv
