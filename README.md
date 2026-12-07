@@ -1,8 +1,8 @@
-Learning Resource Popularity Study
+##Learning Resource Popularity Study
 
 Schools don't know which learning resources actually help students. This project uses the Open University Learning Analytics Dataset (OULAD) to compare how popular each learning material is with how much it actually helps, and shows why the two are different.
 
-Main finding: popularity says almost nothing about impact. Without adjustment, 120 of 168 materials looked helpful. After accounting for each student's prior ability and overall activity, the average effect was 0.02 points, and popularity and impact were barely related (correlation 0.07).
+#Main finding: popularity says almost nothing about impact. Without adjustment, 120 of 168 materials looked helpful. After accounting for each student's prior ability and overall activity, the average effect was 0.02 points, and popularity and impact were barely related (correlation 0.07).
 
 Submission links
 Notebook (HTML export): analysis.html (add the link)
