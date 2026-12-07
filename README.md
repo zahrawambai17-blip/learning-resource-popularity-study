@@ -7,7 +7,7 @@ popularity says almost nothing about impact. Without adjustment, 120 of 168 mate
 
 ## Submission links
 1. Notebook (HTML export):  [analysis.html](https://github.com/zahrawambai17-blip/learning-resource-popularity-study/blob/main/analysis.html) 
-2. Presentation (PDF): [Learning_Resource_Popularity_Study_Slides.pdf](https://github.com/zahrawambai17-blip/learning-resource-popularity-study/blob/main/Learning_Resource_Popularity_Study_Slides.pdf)
+2. Presentation (PDF): [Learning_Resource_Popularity_Study_Slides.pdf](https://github.com/zahrawambai17-blip/learning-resource-popularity-study/raw/main/Learning_Resource_Popularity_Study_Slides.pdf)
 3. Demo video: (add link)
    
 ## What I built
