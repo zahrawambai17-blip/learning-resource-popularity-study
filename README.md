@@ -6,7 +6,7 @@ Schools don't know which learning resources actually help students. This project
 popularity says almost nothing about impact. Without adjustment, 120 of 168 materials looked helpful. After accounting for each student's prior ability and overall activity, the average effect was 0.02 points, and popularity and impact were barely related (correlation 0.07).
 
 ## Submission links
-1. Notebook (HTML export): analysis.html (add the link)
+1. Notebook (HTML export): analysis.html [analysis.html](https://github.com/zahrawambai17-blip/learning-resource-popularity-study/blob/main/analysis.html) 
 2. Presentation (PDF): https://github.com/zahrawambai17-blip/learning-resource-popularity-study/raw/main/Learning_Resource_Popularity_Study_Slides.pdf
 3. Demo video: (add link)
    
