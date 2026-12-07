@@ -1,4 +1,4 @@
-##Learning Resource Popularity Study
+##Learning Resource Popularity Study##
 
 Schools don't know which learning resources actually help students. This project uses the Open University Learning Analytics Dataset (OULAD) to compare how popular each learning material is with how much it actually helps, and shows why the two are different.
 
