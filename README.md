@@ -33,7 +33,8 @@ popularity says almost nothing about impact. Without adjustment, 120 of 168 mate
 The shuffle test matters: random data produces about as many "significant" materials as the real data, so individual results are leads for human review, not conclusions.
 
 ## Project structure
-'''text
+
+```text
 README.md                  this file
 analysis.ipynb             the full analysis (run top to bottom)
 analysis.html              HTML export of the notebook
@@ -44,7 +45,8 @@ data/                      cleaned data and outputs
   clean_students.csv, clean_assessments.csv, clean_clicks.csv
   student_engagement.csv, material_impact.csv
   teacher_report.csv, material_tags.csv
-  
+
+  ```
 ## How to reproduce
 1. Install Python 3.9 or newer, then create and activate a virtual environment:
            -python -m venv venv
@@ -66,18 +68,18 @@ UCI mirror: https://archive.ics.uci.edu/ml/datasets/Open+University+Learning+Ana
 
 The data is anonymised. No personal learner data and no API keys are used in this project.
 
-AI implementation: rule-based material tagger
+## AI implementation: rule-based material tagger
 
 OULAD materials have no titles, so keyword matching on titles isn't possible. The tagger uses three rules:
 
-Content kind: looked up in an approved content index (activity type to kind, e.g. oucontent to "Core course content").
-Topic block: the course block (between assessment deadlines) where most of the material's clicks happen. Needs at least 40% of clicks in one block.
+1. Content kind: looked up in an approved content index (activity type to kind, e.g. oucontent to "Core course content").
+2. Topic block: the course block (between assessment deadlines) where most of the material's clicks happen. Needs at least 40% of clicks in one block.
 Relative audience level: Support, Core or Stretch, from the average first assessment score of its users, compared only with materials in the same block.
 
-Fallback: if a material has fewer than 30 users, or its use is spread across the course, the tag is UNTAGGED with the reason. A material not in the index returns a clear "not in the approved content index" message.
+3. Fallback: if a material has fewer than 30 users, or its use is spread across the course, the tag is UNTAGGED with the reason. A material not in the index returns a clear "not in the approved content index" message.
 
 Sample output:
-
+```text
 Material 546678 (2013J)
   Content kind (index): Core course content
   Topic/block: Block 3 (to TMA3)  [rule: 78% of clicks in this block]
@@ -85,6 +87,7 @@ Material 546678 (2013J)
   Popularity: 52% of students
 
 FALLBACK: not in the approved content index (unknown material or excluded type).
+```
 
 Testing: students were split randomly in half and the materials tagged separately on each half. Block tags agreed on 98% of materials. Level tags agreed on 54% (chance is 33%), so the level is only an indicative signal.
 
