@@ -9,7 +9,7 @@ popularity says almost nothing about impact. Without adjustment, 120 of 168 mate
 1. Notebook (HTML export):  [analysis.html](https://zahrawambai17-blip.github.io/learning-resource-popularity-study/analysis.html)
    - **Source notebook (IPYNB)**: [analysis.ipynb](https://github.com/zahrawambai17-blip/learning-resource-popularity-study/blob/main/analysis.ipynb)
 2. Presentation (PDF): [Learning_Resource_Popularity_Study_Slides.pdf](https://github.com/zahrawambai17-blip/learning-resource-popularity-study/raw/main/Learning_Resource_Popularity_Study_Slides.pdf)
-3. Demo video: (add link)
+3. Demo video:  [demo video](https://youtu.be/BVIkhQC6LtY?si=ZGg6Pk-w0E8pkGeQ)
    
 ## What I built
 1. Data preparation: filters the full OULAD to module AAA (748 students, two presentations).
