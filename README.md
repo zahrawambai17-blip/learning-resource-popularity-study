@@ -17,19 +17,23 @@ popularity says almost nothing about impact. Without adjustment, 120 of 168 mate
 4. Popularity vs. learning impact: adjusted comparison of 168 materials with bootstrap uncertainty and a shuffle test.
 5. Teacher report: sorts materials into REVIEW, KEEP, MONITOR and NO EVIDENCE.
 6. Rule-based material tagger (optional AI feature): tags materials by content kind, course block and relative audience level, with a fallback.
+
 ## Key results
-Check	Result
-1. Materials analysed	168 (those with at least 30 uses)
-2. Looked helpful without adjustment	120 of 168 (average +3.0 points)
-3. Average effect after adjustment	0.02 points (5 positive, 8 negative)
-4. Correlation of popularity and impact	0.07
-5. "Significant" materials: real vs. shuffled data	13 vs. about 13 (range 5 to 25)
-6. Tagger block agreement, split halves	98%
-Tagger level agreement, split halves	54% (chance is 33%)
+
+| Check                                      | Result                                      |
+|--------------------------------------------|---------------------------------------------|
+| Materials analysed                         | 168 (those with at least 30 uses)           |
+| Looked helpful without adjustment          | 120 of 168 (average +3.0 points)            |
+| Average effect after adjustment            | 0.02 points (5 positive, 8 negative)        |
+| Correlation of popularity and impact       | 0.07                                        |
+| "Significant" materials: real vs. shuffled | 13 vs. about 13 (range 5 to 25)             |
+| Tagger block agreement, split halves       | 98%                                         |
+| Tagger level agreement, split halves       | 54% (chance is 33%)                         |
 
 The shuffle test matters: random data produces about as many "significant" materials as the real data, so individual results are leads for human review, not conclusions.
 
-Project structure
+## Project structure
+
 README.md                  this file
 analysis.ipynb             the full analysis (run top to bottom)
 analysis.html              HTML export of the notebook
