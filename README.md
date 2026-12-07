@@ -94,11 +94,11 @@ Testing: students were split randomly in half and the materials tagged separatel
 What I verified myself: the first version made early materials look "Support" and late ones "Stretch". That was survivorship bias (weaker students drop out), so levels are now compared only within the same block. Only about 186 of roughly 390 materials had enough users to get a block tag.
 
 ## Limitations
-Observational data: the results show association, not cause.
-One module (AAA) and two presentations, from a UK distance-learning university, not a school.
-Materials have no titles, so a flagged material can't be named.
-The same student appears in several assessment windows, so the intervals are slightly optimistic.
-168 materials are tested at once, so some false positives are expected (the shuffle test shows this).
+1. Observational data: the results show association, not cause.
+2. One module (AAA) and two presentations, from a UK distance-learning university, not a school.
+3. Materials have no titles, so a flagged material can't be named.
+4. The same student appears in several assessment windows, so the intervals are slightly optimistic.
+5. 168 materials are tested at once, so some false positives are expected (the shuffle test shows this).
 
 ## AI-use reflection
 
